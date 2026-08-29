@@ -1,4 +1,16 @@
-*.db
+# Python environment & cache
 __pycache__/
-.env
+*.py[cod]
+*$py.class
+venv/
 .venv/
+
+# Database & local secrets
+*.db
+*.sqlite3
+.env
+
+# Testing & IDEs
+.pytest_cache/
+.vscode/
+.idea/
